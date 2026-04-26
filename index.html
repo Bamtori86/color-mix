@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Mix Lab - 색 혼합 실험실</title>
+    <meta name="description" content="초등학교 미술 시간을 위한 인터랙티브 색 혼합 시뮬레이터">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app" class="app-container">
+        <header class="header">
+            <h1 class="title">Color Mix Lab</h1>
+            <p class="subtitle">색을 섞어서 새로운 색을 만들어보세요!</p>
+        </header>
+
+        <main class="main-content">
+            <section class="experiment-area">
+                <div class="canvas-container">
+                    <div id="beaker" class="beaker">
+                        <div id="liquid" class="liquid"></div>
+                        <div class="beaker-glass"></div>
+                    </div>
+                </div>
+                
+                <div class="result-info">
+                    <h2 id="color-name">색을 선택하세요</h2>
+                    <p id="color-hex">#FFFFFF</p>
+                </div>
+            </section>
+
+            <section class="controls-area">
+                <div class="palette-group">
+                    <h3>기본 색상</h3>
+                    <div class="palette">
+                        <button class="color-btn red" data-color="red" title="빨강"></button>
+                        <button class="color-btn yellow" data-color="yellow" title="노랑"></button>
+                        <button class="color-btn blue" data-color="blue" title="파랑"></button>
+                    </div>
+                </div>
+
+                <div class="action-group">
+                    <button id="reset-btn" class="action-btn secondary">초기화</button>
+                    <div class="scale-control">
+                        <label for="scale-range">실험 도구 크기</label>
+                        <input type="range" id="scale-range" min="0.5" max="1.5" step="0.1" value="1">
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2026 Color Mix Lab. For Educational Purpose.</p>
+        </footer>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
